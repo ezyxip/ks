@@ -1,0 +1,4 @@
+github.com/AlexandrVIvanov/gigago v0.0.0-20250729093618-4b83fd183991 h1:ETdgUaVYGGRouM7F7NL8URCyAPMSi85zr6TXQNvsC84=
+github.com/AlexandrVIvanov/gigago v0.0.0-20250729093618-4b83fd183991/go.mod h1:uPKgg9KP9Uh/8zdEgjcXUEj16/4gwNON4OCR1IhC4uw=
+github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
+github.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
